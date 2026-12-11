@@ -22,7 +22,7 @@ concurrency:
 jobs:
   perform-release:
     name: Perform Release
-    uses: quarkiverse/.github/.github/workflows/perform-release.yml@main
+    uses: quarkiverse/.github/.github/workflows/perform-release.yml@1a149b8d4bf0cb912c13099e4fab0ce187665337 # main
     secrets: inherit
     with:
       version: ${{github.event.inputs.tag || github.ref_name}}
